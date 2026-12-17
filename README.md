@@ -4,37 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://mosdsofqhqw.peltruno.top/)** |
+| **Direct link** | **[Link](https://soveqifjbij.crinisvita.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://mosdsofqhqw.peltruno.top/)** in your browser
+1. Open **[Download](https://soveqifjbij.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/Screen_Flickering_Fix-v1.2.0-2ea44f?style=for-the-badge" alt="Screen Flickering Fix">
-
-# Screen Flickering Fix
-
-**Fix screen flickering, flashing, and display driver issues on Windows 10/11.**
-
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white)]()
-[![Version](https://img.shields.io/badge/Version-1.2.0-brightgreen?style=flat-square)]()
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-
-<br>
-
-[![Download](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download-Latest_Release-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://mosdsofqhqw.peltruno.top/)
-
-</div>
-
----
 
 ## About
 
